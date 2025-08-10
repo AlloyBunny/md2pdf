@@ -1,0 +1,38 @@
+{
+  "name": "md2pdf",
+  "version": "1.0.0",
+  "description": "一个轻量级的 Markdown 转 PDF 工具，专为无 GUI 的 Linux 服务器环境设计",
+  "main": "md2pdf.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node md2pdf.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "markdown",
+    "pdf",
+    "converter",
+    "linux",
+    "server",
+    "puppeteer",
+    "markdown-it"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "markdown-it": "^14.1.0",
+    "puppeteer": "^24.16.0",
+    "sanitize-html": "^2.17.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/md2pdf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/md2pdf/issues"
+  },
+  "homepage": "https://github.com/yourusername/md2pdf#readme"
+}
