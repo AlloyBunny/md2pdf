@@ -39,7 +39,30 @@ const html = `
       line-height: 1.6;
       color: #333;
     }
-    h1, h2, h3, h4, h5, h6 {
+    
+    /* 确保所有文本元素使用固定字体大小 */
+    body, p, div, span, li, td, th {
+      font-size: 14px !important;
+    }
+    
+    /* 标题字体大小 */
+    h1 {
+      font-size: 24px !important;
+      margin: 1.2em 0 0.6em;
+      font-weight: bold;
+    }
+    h2 {
+      font-size: 20px !important;
+      margin: 1.2em 0 0.6em;
+      font-weight: bold;
+    }
+    h3 {
+      font-size: 18px !important;
+      margin: 1.2em 0 0.6em;
+      font-weight: bold;
+    }
+    h4, h5, h6 {
+      font-size: 16px !important;
       margin: 1.2em 0 0.6em;
       font-weight: bold;
     }
@@ -95,7 +118,7 @@ const html = `
   });
 
   const page = await browser.newPage();
-  await page.setContent(html, { waitUntil: 'networkidle0' });
+  await page.setContent(html, { waitUntil: 'domcontentloaded' });
 
   await page.pdf({
     path: pdfFile,
